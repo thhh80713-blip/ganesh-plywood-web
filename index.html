@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Plywood Agencies</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; }
+        header { background-color: #1a1a1a; color: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { margin: 0; font-size: 24px; letter-spacing: 1px; }
+        .cart-icon { font-weight: bold; cursor: pointer; }
+        
+        /* The Hero Section now holds your image */
+        .hero { background-color: #e0e0e0; height: 300px; display: flex; align-items: center; justify-content: center; text-align: center; border-bottom: 4px solid #8b5a2b; overflow: hidden; }
+        
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .category-card { background-color: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); text-align: center; cursor: pointer; transition: transform 0.2s; }
+        .category-card:hover { transform: translateY(-5px); border-bottom: 3px solid #1a1a1a; }
+        .category-card h3 { margin: 0; font-size: 22px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GANESH PLYWOOD AGENCIES</h1>
+        <div class="cart-icon">🛒 Cart (0)</div>
+    </header>
+
+    <div class="hero">
+        <!-- This is where it looks for your shop.jpg image -->
+        <img src="images/shop.jpg" alt="Ganesh Plywood Agencies" style="width: 100%; height: 300px; object-fit: cover;">
+    </div>
+
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 30px;">Our Products</h2>
+        
+        <div class="category-grid">
+            <div class="category-card">
+                <h3>🪵 Premium Plywoods</h3>
+                <p>High durability sheets for all needs.</p>
+            </div>
+            
+            <div class="category-card">
+                <h3>🚪 Wooden Doors</h3>
+                <p>Elegant and strong main doors.</p>
+            </div>
+            
+            <!-- This card now correctly clicks over to the PVC Doors page -->
+            <div class="category-card" onclick="window.location.href='pvc-doors.html'">
+                <h3>🚿 PVC Doors</h3>
+                <p>Waterproof & long-lasting.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

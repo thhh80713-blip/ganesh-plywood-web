@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PVC Doors - Ganesh Plywood Agencies</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; background-color: #f8f9fa; color: #333; }
+        header { background-color: #1a1a1a; color: #fff; padding: 20px; display: flex; justify-content: space-between; }
+        .back-btn { color: #fff; text-decoration: none; font-size: 16px; font-weight: bold; }
+        .back-btn:hover { text-decoration: underline; }
+
+        .product-container { max-width: 1000px; margin: 40px auto; display: flex; flex-wrap: wrap; gap: 40px; padding: 30px; background: #fff; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        .product-image { flex: 1; min-width: 300px; display: flex; align-items: center; justify-content: center; }
+        .product-details { flex: 1; min-width: 300px; }
+        h2 { font-size: 28px; margin-top: 0; color: #1a1a1a; }
+        .price { font-size: 26px; color: #8b5a2b; font-weight: bold; margin: 15px 0; }
+        
+        .option-group { margin-bottom: 25px; }
+        .option-title { font-weight: bold; margin-bottom: 10px; display: block; color: #555;}
+        select { width: 100%; padding: 12px; font-size: 16px; border: 2px solid #ccc; border-radius: 4px; cursor: pointer; }
+        
+        .color-options { display: flex; gap: 15px; }
+        .color-box { width: 40px; height: 40px; border-radius: 50%; cursor: pointer; border: 3px solid transparent; }
+        .color-box:hover { border-color: #1a1a1a; }
+        .brown { background-color: #8b4513; }
+        .white { background-color: #ffffff; border: 2px solid #ccc; }
+        .grey { background-color: #808080; }
+
+        .add-btn { background-color: #1a1a1a; color: white; border: none; padding: 15px 30px; font-size: 18px; width: 100%; border-radius: 4px; cursor: pointer; margin-top: 10px; transition: 0.2s; font-weight: bold; }
+        .add-btn:hover { background-color: #8b5a2b; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="back-btn">← Back to Shop</a>
+        <div class="cart-icon">🛒 Cart (0)</div>
+    </header>
+
+    <div class="product-container">
+        
+        <div class="product-image">
+            <!-- This is where it looks for your pvc-door.jpg image -->
+            <img src="images/pvc-door.jpg" alt="Premium PVC Door" style="width: 100%; max-width: 400px; border-radius: 8px;">
+        </div>
+        
+        <div class="product-details">
+            <h2>Premium Waterproof PVC Door</h2>
+            <div class="price" id="door-price">₹ 2,500</div>
+            <p>High-quality, completely water-resistant PVC door perfect for bathrooms. Termite-proof, lightweight, and incredibly durable.</p>
+            
+            <div class="option-group">
+                <span class="option-title">Available Colors:</span>
+                <div class="color-options">
+                    <div class="color-box brown" title="Teak Wood"></div>
+                    <div class="color-box white" title="Pure White"></div>
+                    <div class="color-box grey" title="Modern Grey"></div>
+                </div>
+            </div>
+
+            <div class="option-group">
+                <span class="option-title">Select Size (Height x Width):</span>
+                <select id="size-selector" onchange="updatePrice()">
+                    <option value="2500">78" x 27" (Standard Bathroom) - ₹2,500</option>
+                    <option value="2800">78" x 30" (Large Bathroom) - ₹2,800</option>
+                    <option value="3200">78" x 36" (Bedroom Door) - ₹3,200</option>
+                </select>
+            </div>
+
+            <button class="add-btn" onclick="alert('Item successfully added to your cart!')">Add to Cart</button>
+        </div>
+    </div>
+
+    <script>
+        function updatePrice() {
+            const selector = document.getElementById("size-selector");
+            const priceDisplay = document.getElementById("door-price");
+            const newPrice = Number(selector.value).toLocaleString('en-IN');
+            priceDisplay.innerHTML = "₹ " + newPrice;
+        }
+    </script>
+</body>
+</html>
